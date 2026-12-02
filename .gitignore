@@ -1,0 +1,16 @@
+# Секреты и локальные данные
+.env
+
+# Виртуальное окружение
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Служебные файлы vkbottle, логи и системы
+.vkbottle/
+bot.log
+.DS_Store
